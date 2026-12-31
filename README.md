@@ -14,10 +14,10 @@ Academic Year: 2026–27
 
 Submitted By
 
-Prajwal KV - BIET26CS618
-Nandeesha Lakkappanavara - BIET26CS663
-Parit Satish Anil - BIET26CS656
-Pavan BV - BIET26CS823
+Prajwal KV - BIET26CS618.
+Nandeesha Lakkappanavara - BIET26CS663.
+Parit Satish Anil - BIET26CS656.
+Pavan BV - BIET26CS823.
 
 Project Activities
 
